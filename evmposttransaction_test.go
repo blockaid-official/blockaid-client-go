@@ -115,7 +115,7 @@ func TestEvmPostTransactionScanWithOptionalParams(t *testing.T) {
 				Type:     blockaidclientgo.F(blockaidclientgo.EvmPostTransactionScanParamsTransactionHintsCrossChainBridgeHintDestinationAssetCrossChainBridgeNativeAssetTypeNative),
 				RawValue: blockaidclientgo.F("raw_value"),
 			}),
-			DestinationChain: blockaidclientgo.F(blockaidclientgo.TransactionScanSupportedChainAbstract),
+			DestinationChain: blockaidclientgo.F(blockaidclientgo.TransactionScanSupportedChainApechain),
 		}}),
 	})
 	if err != nil {
