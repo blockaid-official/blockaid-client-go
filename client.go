@@ -23,7 +23,6 @@ type Client struct {
 	Hedera             *HederaService
 	Stellar            *StellarService
 	Bitcoin            *BitcoinService
-	Starknet           *StarknetService
 	Sui                *SuiService
 	Site               *SiteService
 	Scan               *ScanService
@@ -78,7 +77,6 @@ func NewClient(opts ...option.RequestOption) (r *Client) {
 	r.Hedera = NewHederaService(opts...)
 	r.Stellar = NewStellarService(opts...)
 	r.Bitcoin = NewBitcoinService(opts...)
-	r.Starknet = NewStarknetService(opts...)
 	r.Sui = NewSuiService(opts...)
 	r.Site = NewSiteService(opts...)
 	r.Scan = NewScanService(opts...)
