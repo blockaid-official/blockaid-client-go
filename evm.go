@@ -317,7 +317,6 @@ func (r BulkTransactionScanSupportedChain) IsKnown() bool {
 type TokenScanSupportedChain string
 
 const (
-	TokenScanSupportedChainAbstract        TokenScanSupportedChain = "abstract"
 	TokenScanSupportedChainArbitrum        TokenScanSupportedChain = "arbitrum"
 	TokenScanSupportedChainArc             TokenScanSupportedChain = "arc"
 	TokenScanSupportedChainAvalanche       TokenScanSupportedChain = "avalanche"
@@ -356,7 +355,7 @@ const (
 
 func (r TokenScanSupportedChain) IsKnown() bool {
 	switch r {
-	case TokenScanSupportedChainAbstract, TokenScanSupportedChainArbitrum, TokenScanSupportedChainArc, TokenScanSupportedChainAvalanche, TokenScanSupportedChainBase, TokenScanSupportedChainBaseSepolia, TokenScanSupportedChainBerachain, TokenScanSupportedChainBsc, TokenScanSupportedChainEthereum, TokenScanSupportedChainFlare, TokenScanSupportedChainHedera, TokenScanSupportedChainHyperevm, TokenScanSupportedChainInk, TokenScanSupportedChainLinea, TokenScanSupportedChainMegaeth, TokenScanSupportedChainMonad, TokenScanSupportedChainOptimism, TokenScanSupportedChainPolygon, TokenScanSupportedChainRobinhood, TokenScanSupportedChainRonin, TokenScanSupportedChainScroll, TokenScanSupportedChainSei, TokenScanSupportedChainSolana, TokenScanSupportedChainSoneium, TokenScanSupportedChainSoneiumMinato, TokenScanSupportedChainStarknet, TokenScanSupportedChainStarknetSepolia, TokenScanSupportedChainStellar, TokenScanSupportedChainSui, TokenScanSupportedChainTempo, TokenScanSupportedChainTron, TokenScanSupportedChainUnichain, TokenScanSupportedChainXlayer, TokenScanSupportedChainZksync, TokenScanSupportedChainZora:
+	case TokenScanSupportedChainArbitrum, TokenScanSupportedChainArc, TokenScanSupportedChainAvalanche, TokenScanSupportedChainBase, TokenScanSupportedChainBaseSepolia, TokenScanSupportedChainBerachain, TokenScanSupportedChainBsc, TokenScanSupportedChainEthereum, TokenScanSupportedChainFlare, TokenScanSupportedChainHedera, TokenScanSupportedChainHyperevm, TokenScanSupportedChainInk, TokenScanSupportedChainLinea, TokenScanSupportedChainMegaeth, TokenScanSupportedChainMonad, TokenScanSupportedChainOptimism, TokenScanSupportedChainPolygon, TokenScanSupportedChainRobinhood, TokenScanSupportedChainRonin, TokenScanSupportedChainScroll, TokenScanSupportedChainSei, TokenScanSupportedChainSolana, TokenScanSupportedChainSoneium, TokenScanSupportedChainSoneiumMinato, TokenScanSupportedChainStarknet, TokenScanSupportedChainStarknetSepolia, TokenScanSupportedChainStellar, TokenScanSupportedChainSui, TokenScanSupportedChainTempo, TokenScanSupportedChainTron, TokenScanSupportedChainUnichain, TokenScanSupportedChainXlayer, TokenScanSupportedChainZksync, TokenScanSupportedChainZora:
 		return true
 	}
 	return false
@@ -366,8 +365,7 @@ func (r TokenScanSupportedChain) IsKnown() bool {
 type TransactionScanSupportedChain string
 
 const (
-	TransactionScanSupportedChainAbstract        TransactionScanSupportedChain = "abstract"
-	TransactionScanSupportedChainAbstractTestnet TransactionScanSupportedChain = "abstract-testnet"
+	TransactionScanSupportedChain0g              TransactionScanSupportedChain = "0g"
 	TransactionScanSupportedChainApechain        TransactionScanSupportedChain = "apechain"
 	TransactionScanSupportedChainArbitrum        TransactionScanSupportedChain = "arbitrum"
 	TransactionScanSupportedChainArc             TransactionScanSupportedChain = "arc"
@@ -377,6 +375,7 @@ const (
 	TransactionScanSupportedChainBaseSepolia     TransactionScanSupportedChain = "base-sepolia"
 	TransactionScanSupportedChainBerachain       TransactionScanSupportedChain = "berachain"
 	TransactionScanSupportedChainBsc             TransactionScanSupportedChain = "bsc"
+	TransactionScanSupportedChainElysium         TransactionScanSupportedChain = "elysium"
 	TransactionScanSupportedChainEthereum        TransactionScanSupportedChain = "ethereum"
 	TransactionScanSupportedChainEthereumSepolia TransactionScanSupportedChain = "ethereum-sepolia"
 	TransactionScanSupportedChainFlare           TransactionScanSupportedChain = "flare"
@@ -405,6 +404,7 @@ const (
 	TransactionScanSupportedChainSei             TransactionScanSupportedChain = "sei"
 	TransactionScanSupportedChainSoneium         TransactionScanSupportedChain = "soneium"
 	TransactionScanSupportedChainSoneiumMinato   TransactionScanSupportedChain = "soneium-minato"
+	TransactionScanSupportedChainTelcoin         TransactionScanSupportedChain = "telcoin"
 	TransactionScanSupportedChainTempo           TransactionScanSupportedChain = "tempo"
 	TransactionScanSupportedChainTempoTestnet    TransactionScanSupportedChain = "tempo-testnet"
 	TransactionScanSupportedChainTron            TransactionScanSupportedChain = "tron"
@@ -419,7 +419,7 @@ const (
 
 func (r TransactionScanSupportedChain) IsKnown() bool {
 	switch r {
-	case TransactionScanSupportedChainAbstract, TransactionScanSupportedChainAbstractTestnet, TransactionScanSupportedChainApechain, TransactionScanSupportedChainArbitrum, TransactionScanSupportedChainArc, TransactionScanSupportedChainAvalanche, TransactionScanSupportedChainAvalancheFuji, TransactionScanSupportedChainBase, TransactionScanSupportedChainBaseSepolia, TransactionScanSupportedChainBerachain, TransactionScanSupportedChainBsc, TransactionScanSupportedChainEthereum, TransactionScanSupportedChainEthereumSepolia, TransactionScanSupportedChainFlare, TransactionScanSupportedChainFlowEvm, TransactionScanSupportedChainGiwaSepolia, TransactionScanSupportedChainGnosis, TransactionScanSupportedChainHedera, TransactionScanSupportedChainHyperevm, TransactionScanSupportedChainInk, TransactionScanSupportedChainInkSepolia, TransactionScanSupportedChainKaia, TransactionScanSupportedChainKatana, TransactionScanSupportedChainKiteAI, TransactionScanSupportedChainLinea, TransactionScanSupportedChainMantle, TransactionScanSupportedChainMegaeth, TransactionScanSupportedChainMonad, TransactionScanSupportedChainMonadTestnet, TransactionScanSupportedChainOptimism, TransactionScanSupportedChainPlasma, TransactionScanSupportedChainPlume, TransactionScanSupportedChainPolygon, TransactionScanSupportedChainRobinhood, TransactionScanSupportedChainRonin, TransactionScanSupportedChainScroll, TransactionScanSupportedChainSei, TransactionScanSupportedChainSoneium, TransactionScanSupportedChainSoneiumMinato, TransactionScanSupportedChainTempo, TransactionScanSupportedChainTempoTestnet, TransactionScanSupportedChainTron, TransactionScanSupportedChainUnichain, TransactionScanSupportedChainWorldchain, TransactionScanSupportedChainXdc, TransactionScanSupportedChainXlayer, TransactionScanSupportedChainZksync, TransactionScanSupportedChainZksyncSepolia, TransactionScanSupportedChainZora:
+	case TransactionScanSupportedChain0g, TransactionScanSupportedChainApechain, TransactionScanSupportedChainArbitrum, TransactionScanSupportedChainArc, TransactionScanSupportedChainAvalanche, TransactionScanSupportedChainAvalancheFuji, TransactionScanSupportedChainBase, TransactionScanSupportedChainBaseSepolia, TransactionScanSupportedChainBerachain, TransactionScanSupportedChainBsc, TransactionScanSupportedChainElysium, TransactionScanSupportedChainEthereum, TransactionScanSupportedChainEthereumSepolia, TransactionScanSupportedChainFlare, TransactionScanSupportedChainFlowEvm, TransactionScanSupportedChainGiwaSepolia, TransactionScanSupportedChainGnosis, TransactionScanSupportedChainHedera, TransactionScanSupportedChainHyperevm, TransactionScanSupportedChainInk, TransactionScanSupportedChainInkSepolia, TransactionScanSupportedChainKaia, TransactionScanSupportedChainKatana, TransactionScanSupportedChainKiteAI, TransactionScanSupportedChainLinea, TransactionScanSupportedChainMantle, TransactionScanSupportedChainMegaeth, TransactionScanSupportedChainMonad, TransactionScanSupportedChainMonadTestnet, TransactionScanSupportedChainOptimism, TransactionScanSupportedChainPlasma, TransactionScanSupportedChainPlume, TransactionScanSupportedChainPolygon, TransactionScanSupportedChainRobinhood, TransactionScanSupportedChainRonin, TransactionScanSupportedChainScroll, TransactionScanSupportedChainSei, TransactionScanSupportedChainSoneium, TransactionScanSupportedChainSoneiumMinato, TransactionScanSupportedChainTelcoin, TransactionScanSupportedChainTempo, TransactionScanSupportedChainTempoTestnet, TransactionScanSupportedChainTron, TransactionScanSupportedChainUnichain, TransactionScanSupportedChainWorldchain, TransactionScanSupportedChainXdc, TransactionScanSupportedChainXlayer, TransactionScanSupportedChainZksync, TransactionScanSupportedChainZksyncSepolia, TransactionScanSupportedChainZora:
 		return true
 	}
 	return false
