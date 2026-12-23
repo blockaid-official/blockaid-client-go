@@ -324,6 +324,7 @@ const (
 	TokenScanSupportedChainBaseSepolia     TokenScanSupportedChain = "base-sepolia"
 	TokenScanSupportedChainBerachain       TokenScanSupportedChain = "berachain"
 	TokenScanSupportedChainBsc             TokenScanSupportedChain = "bsc"
+	TokenScanSupportedChainElysium         TokenScanSupportedChain = "elysium"
 	TokenScanSupportedChainEthereum        TokenScanSupportedChain = "ethereum"
 	TokenScanSupportedChainFlare           TokenScanSupportedChain = "flare"
 	TokenScanSupportedChainHedera          TokenScanSupportedChain = "hedera"
@@ -355,7 +356,7 @@ const (
 
 func (r TokenScanSupportedChain) IsKnown() bool {
 	switch r {
-	case TokenScanSupportedChainArbitrum, TokenScanSupportedChainArc, TokenScanSupportedChainAvalanche, TokenScanSupportedChainBase, TokenScanSupportedChainBaseSepolia, TokenScanSupportedChainBerachain, TokenScanSupportedChainBsc, TokenScanSupportedChainEthereum, TokenScanSupportedChainFlare, TokenScanSupportedChainHedera, TokenScanSupportedChainHyperevm, TokenScanSupportedChainInk, TokenScanSupportedChainLinea, TokenScanSupportedChainMegaeth, TokenScanSupportedChainMonad, TokenScanSupportedChainOptimism, TokenScanSupportedChainPolygon, TokenScanSupportedChainRobinhood, TokenScanSupportedChainRonin, TokenScanSupportedChainScroll, TokenScanSupportedChainSei, TokenScanSupportedChainSolana, TokenScanSupportedChainSoneium, TokenScanSupportedChainSoneiumMinato, TokenScanSupportedChainStarknet, TokenScanSupportedChainStarknetSepolia, TokenScanSupportedChainStellar, TokenScanSupportedChainSui, TokenScanSupportedChainTempo, TokenScanSupportedChainTron, TokenScanSupportedChainUnichain, TokenScanSupportedChainXlayer, TokenScanSupportedChainZksync, TokenScanSupportedChainZora:
+	case TokenScanSupportedChainArbitrum, TokenScanSupportedChainArc, TokenScanSupportedChainAvalanche, TokenScanSupportedChainBase, TokenScanSupportedChainBaseSepolia, TokenScanSupportedChainBerachain, TokenScanSupportedChainBsc, TokenScanSupportedChainElysium, TokenScanSupportedChainEthereum, TokenScanSupportedChainFlare, TokenScanSupportedChainHedera, TokenScanSupportedChainHyperevm, TokenScanSupportedChainInk, TokenScanSupportedChainLinea, TokenScanSupportedChainMegaeth, TokenScanSupportedChainMonad, TokenScanSupportedChainOptimism, TokenScanSupportedChainPolygon, TokenScanSupportedChainRobinhood, TokenScanSupportedChainRonin, TokenScanSupportedChainScroll, TokenScanSupportedChainSei, TokenScanSupportedChainSolana, TokenScanSupportedChainSoneium, TokenScanSupportedChainSoneiumMinato, TokenScanSupportedChainStarknet, TokenScanSupportedChainStarknetSepolia, TokenScanSupportedChainStellar, TokenScanSupportedChainSui, TokenScanSupportedChainTempo, TokenScanSupportedChainTron, TokenScanSupportedChainUnichain, TokenScanSupportedChainXlayer, TokenScanSupportedChainZksync, TokenScanSupportedChainZora:
 		return true
 	}
 	return false
