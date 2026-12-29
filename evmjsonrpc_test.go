@@ -88,7 +88,7 @@ func TestEvmJsonRpcScanWithOptionalParams(t *testing.T) {
 				Type:     blockaidclientgo.F(blockaidclientgo.EvmJsonRpcScanParamsTransactionHintsCrossChainBridgeHintDestinationAssetCrossChainBridgeNativeAssetTypeNative),
 				RawValue: blockaidclientgo.F("raw_value"),
 			}),
-			DestinationChain: blockaidclientgo.F(blockaidclientgo.TransactionScanSupportedChainAbstract),
+			DestinationChain: blockaidclientgo.F(blockaidclientgo.TransactionScanSupportedChain0g),
 		}}),
 	})
 	if err != nil {
